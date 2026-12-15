@@ -1,0 +1,11 @@
+{
+  "name": "facthashjs",
+  "version": "1.0.0",
+  "description": "FactHash — factoradic mix hash (JavaScript).",
+  "type": "module",
+  "main": "./FactHash.js",
+  "exports": {
+    ".": "./FactHash.js"
+  },
+  "license": "Apache-2.0"
+}
